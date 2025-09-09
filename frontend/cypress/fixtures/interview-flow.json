@@ -1,0 +1,25 @@
+{
+  "interviewFlow": {
+    "positionName": "Position Title from Mock",
+    "interviewFlow": {
+      "interviewSteps": [
+        {
+          "id": 1,
+          "name": "Initial Review"
+        },
+        {
+          "id": 2,
+          "name": "Technical Interview"
+        },
+        {
+          "id": 3,
+          "name": "HR Interview"
+        },
+        {
+          "id": 4,
+          "name": "Final Review"
+        }
+      ]
+    }
+  }
+}

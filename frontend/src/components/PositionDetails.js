@@ -107,7 +107,7 @@ const PositionsDetails = () => {
 
     return (
         <Container className="mt-5">
-            <Button variant="link" onClick={() => navigate('/positions')} className="mb-3">
+            <Button variant="link" onClick={() => navigate('/positions')} className="mb-3" data-testid="back-button">
                 Volver a Posiciones
             </Button>
             <h2 className="text-center mb-4">{positionName}</h2>
